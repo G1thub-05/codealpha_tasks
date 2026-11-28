@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="Assets/codealpha-animated-header.svg"
+       width="100%"
+       alt="CodeAlpha Internship Tasks"/>
+</p>
+
 ## *01-Simple E-Commerce Store*
 
 <p align=justify>GlassMart is a full-stack e-commerce web application designed to provide users with a seamless online shopping experience. It allows users to browse available products, view product details, and place orders through an interactive storefront. The application is developed using React.js for the frontend and Spring Boot for the backend. React provides a responsive and interactive user interface, while Spring Boot handles business logic, REST API development, and database operations. GlassMart demonstrates the development of a complete full-stack e-commerce application by integrating a modern frontend, RESTful backend services, layered architecture, and persistent database storage.</p>
