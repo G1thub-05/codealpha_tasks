@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.npm-cache/
+backend/.m2-repository/
+target/
+.env
+.env.local
+*.env.local
+*.log
